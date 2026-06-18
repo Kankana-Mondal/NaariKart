@@ -1,4 +1,3 @@
-
 import { motion } from 'framer-motion';
 import {
   X,
@@ -9,6 +8,7 @@ import {
   HelpCircle,
   MessageCircle,
 } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 
 
@@ -69,7 +69,7 @@ export default function Footer() {
                     >
                       <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-xl bg-[#F8F3F0] ring-1 ring-[#D9C2B5]">
                         <img
-                          src="/src/assets/logo.png"
+                          src={logo}
                           alt="NaariKart logo"
                           className="h-[88%] w-[88%] object-contain"
                           loading="lazy"
